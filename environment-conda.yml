@@ -1,0 +1,36 @@
+name: agentsimulator
+channels:
+  - pytorch
+  - pyg
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - pip
+  - numpy=1.26.4
+  - scipy=1.16.2
+  - pandas=2.3.2
+  - scikit-learn
+  - tqdm=4.66.5
+  - requests=2.32.3
+  - typing-extensions=4.5.0
+  
+  # PyTorch ecosystem
+  - pytorch>=1.12.0
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8  # or 12.1 depending on your CUDA version
+  
+  # PyTorch Geometric
+  - pyg>=2.0.0
+  
+  # Pip dependencies (packages not available in conda)
+  - pip:
+    - langchain==0.0.157
+    - openai==0.27.8
+    - tiktoken==0.11.0
+    - httpx==0.25.0
+    - jsonschema==4.25.1
+    - fastjsonschema==2.21.2
+    - dhg>=0.8.0  # Install from source if needed

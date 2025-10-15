@@ -1,0 +1,13 @@
+fastjsonschema=2.21.2=pypi_0
+httpx=0.25.0=pypi_0
+jsonschema=4.25.1=pypi_0
+jsonschema-specifications=2025.9.1=pypi_0
+langchain=0.0.157=pypi_0
+numpy=1.26.4=pypi_0
+openai=0.27.8=pypi_0
+pandas=2.3.2=pypi_0
+requests=2.32.3=py312h06a4308_1
+requests-file=2.1.0=pypi_0
+scipy=1.16.2=pypi_0
+tiktoken=0.11.0=pypi_0
+tqdm=4.66.5=py312he106c6f_0
